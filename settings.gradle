@@ -15,8 +15,8 @@ include 'hextant-expr'
 if (file("../kollektion").exists()) {
     includeBuild("../kollektion")
 }
-if (file("../reaktive").exists()) {
-    includeBuild("../reaktive")
+if (file("../ReaKtive").exists()) {
+    includeBuild("../ReaKtive")
 }
 if (file("../fx-utils").exists()) {
     includeBuild("../fx-utils")
