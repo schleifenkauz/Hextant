@@ -12,7 +12,7 @@ import org.kordamp.ikonli.materialdesign2.MaterialDesignF
 
 class CommandListView(
     title: String, commands: List<Command<*, *>>
-) : SimpleSelectorPrompt<Command<*, *>>(commands, title) {
+) : SimpleSelectorPrompt<Command<*, *>>(title, commands) {
     override fun displayText(option: Command<*, *>): String = option.name
 
     override fun createCell(option: Command<*, *>): Region {
